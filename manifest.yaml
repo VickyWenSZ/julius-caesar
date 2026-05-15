@@ -1,0 +1,23 @@
+name: caesar
+version: 1.0.0
+domains:
+- caesar
+language: it
+sources:
+- url: https://en.wikipedia.org/wiki/Julius_Caesar
+  fetched: '2026-05-10'
+  hash: 6f8cb28a83cad4b05edead944b1742527466733170923d84298a0888a722ac54
+signature: null
+min_node_version: 0.1.0
+summary: 'Focused on Gaius Julius Caesar’s career (c. 58–44 BC), this pack traces
+  his military campaigns and key battles—Gallic Wars (including Vercingetorix, Alesia),
+  Britain, the Rhine bridge, Civil War engagements (Pharsalus, Munda), the Alexandrine
+  War (Cleopatra, Ptolemy XIII), and Zela (“veni, vidi, vici”)—alongside political
+  turning points (Crossing the Rubicon, First Triumvirate with Pompey and Crassus,
+  dictatorship 49–44 BC, Pontifex Maximus), his assassination on the Ides of March,
+  and the immediate aftermath (Brutus, Cassius, Second Triumvirate: Octavian, Antony,
+  Lepidus). It also covers Caesar’s propaganda and historiography (Commentarii on
+  the Gallic War and Civil War), institutional and social reforms (including the Julian
+  calendar), themes of caesarism and imperial titulature (Caesar → Kaiser/Tsar), contested
+  personal issues (health, Nicomedes rumours), lost works, and long-term reception
+  and commemoration.'
